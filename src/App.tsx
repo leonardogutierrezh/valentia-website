@@ -5,6 +5,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { I18nProvider } from "@/lib/i18n";
 import { ScrollManager } from "@/components/ScrollManager";
+import { MetaPixelPageView } from "@/components/MetaPixelPageView";
 import Index from "./pages/Index.tsx";
 import Pricing from "./pages/Pricing.tsx";
 import Guide from "./pages/Guide.tsx";
@@ -23,6 +24,7 @@ const App = () => (
       <Sonner />
       <BrowserRouter>
         <ScrollManager />
+        <MetaPixelPageView />
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/pricing" element={<Pricing />} />
